@@ -1,0 +1,6 @@
+source,position,id,reason
+CSV,строка 81,T9001,ImportErrorRecord: поле opened: неверный формат даты и времени «2026-13-40 10:00»
+CSV,строка 82,T9002,IntegrityError: CHECK constraint failed: resolved_at IS NULL OR (resolved_at GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9] [0-9][0-9]:[0-9][0-9]' AND juliand
+CSV,строка 83,T9003,IntegrityError: FOREIGN KEY constraint failed
+JSON,events[198],E9001,IntegrityError: FOREIGN KEY constraint failed
+JSON,work[102],W9001,IntegrityError: CHECK constraint failed: minutes BETWEEN 1 AND 480

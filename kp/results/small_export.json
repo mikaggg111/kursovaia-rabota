@@ -1,0 +1,99 @@
+{
+ "tickets": [
+  {
+   "ticket_id": "T001",
+   "subject": "Нет доступа к сети",
+   "category_id": "NET",
+   "requester_id": "U01",
+   "agent_id": "A01",
+   "priority": "high",
+   "status": "in_progress",
+   "opened_at": "2026-03-02 09:00",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T002",
+   "subject": "Не приходит почта",
+   "category_id": "MAIL",
+   "requester_id": "U02",
+   "agent_id": "A01",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-03-02 10:00",
+   "resolved_at": "2026-03-02 16:00"
+  },
+  {
+   "ticket_id": "T003",
+   "subject": "Не работает VPN",
+   "category_id": "NET",
+   "requester_id": "U03",
+   "agent_id": "A02",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-03-03 11:00",
+   "resolved_at": "2026-03-04 11:00"
+  },
+  {
+   "ticket_id": "T004",
+   "subject": "Переполнен ящик",
+   "category_id": "MAIL",
+   "requester_id": "U02",
+   "agent_id": null,
+   "priority": "low",
+   "status": "new",
+   "opened_at": "2026-03-05 09:30",
+   "resolved_at": null
+  }
+ ],
+ "events": [
+  {
+   "event_id": "E001",
+   "ticket_id": "T001",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-03-02 09:20"
+  },
+  {
+   "event_id": "E002",
+   "ticket_id": "T002",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-03-02 10:10"
+  },
+  {
+   "event_id": "E003",
+   "ticket_id": "T002",
+   "event_kind": "resolved",
+   "agent_id": "A01",
+   "occurred_at": "2026-03-02 16:00"
+  },
+  {
+   "event_id": "E004",
+   "ticket_id": "T003",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-03-03 11:30"
+  },
+  {
+   "event_id": "E005",
+   "ticket_id": "T003",
+   "event_kind": "waiting",
+   "agent_id": "A02",
+   "occurred_at": "2026-03-03 15:00"
+  },
+  {
+   "event_id": "E006",
+   "ticket_id": "T003",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-03-04 09:00"
+  },
+  {
+   "event_id": "E007",
+   "ticket_id": "T003",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-03-04 11:00"
+  }
+ ]
+}

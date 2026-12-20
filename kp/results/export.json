@@ -1,0 +1,2265 @@
+{
+ "tickets": [
+  {
+   "ticket_id": "T0001",
+   "subject": "Обрыв Wi-Fi в кабинете",
+   "category_id": "NET",
+   "requester_id": "u05",
+   "agent_id": "A02",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-09 17:29",
+   "resolved_at": "2026-05-11 18:17"
+  },
+  {
+   "ticket_id": "T0002",
+   "subject": "Ошибка отправки письма",
+   "category_id": "MAIL",
+   "requester_id": "u30",
+   "agent_id": "A02",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-05-04 16:46",
+   "resolved_at": "2026-05-06 17:48"
+  },
+  {
+   "ticket_id": "T0003",
+   "subject": "Нет доступа к сети",
+   "category_id": "NET",
+   "requester_id": "u28",
+   "agent_id": null,
+   "priority": "normal",
+   "status": "new",
+   "opened_at": "2026-05-07 08:35",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0004",
+   "subject": "Нужна установка ПО",
+   "category_id": "SOFT",
+   "requester_id": "u07",
+   "agent_id": "A06",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-01-23 16:47",
+   "resolved_at": "2026-01-26 20:12"
+  },
+  {
+   "ticket_id": "T0005",
+   "subject": "Принтер не печатает",
+   "category_id": "PRN",
+   "requester_id": "u29",
+   "agent_id": "A02",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-03-27 09:56",
+   "resolved_at": "2026-03-28 18:15"
+  },
+  {
+   "ticket_id": "T0006",
+   "subject": "Не работает VPN",
+   "category_id": "NET",
+   "requester_id": "u04",
+   "agent_id": "A03",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-01-30 09:23",
+   "resolved_at": "2026-01-31 14:07"
+  },
+  {
+   "ticket_id": "T0007",
+   "subject": "Зависает офисный пакет",
+   "category_id": "SOFT",
+   "requester_id": "u26",
+   "agent_id": "A04",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-05-25 11:57",
+   "resolved_at": "2026-05-25 15:41"
+  },
+  {
+   "ticket_id": "T0008",
+   "subject": "Шумит системный блок",
+   "category_id": "HARD",
+   "requester_id": "u06",
+   "agent_id": "A06",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-05-31 08:58",
+   "resolved_at": "2026-05-31 11:04"
+  },
+  {
+   "ticket_id": "T0009",
+   "subject": "Не работает VPN",
+   "category_id": "NET",
+   "requester_id": "u28",
+   "agent_id": "A01",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-03-22 15:04",
+   "resolved_at": "2026-03-23 13:03"
+  },
+  {
+   "ticket_id": "T0010",
+   "subject": "Не запускается программа",
+   "category_id": "SOFT",
+   "requester_id": "u11",
+   "agent_id": "A03",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-05 10:03",
+   "resolved_at": "2026-05-05 15:37"
+  },
+  {
+   "ticket_id": "T0011",
+   "subject": "Ошибка при обновлении",
+   "category_id": "SOFT",
+   "requester_id": "u26",
+   "agent_id": "A03",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-02-27 08:52",
+   "resolved_at": "2026-02-28 16:55"
+  },
+  {
+   "ticket_id": "T0012",
+   "subject": "Не работает клавиатура",
+   "category_id": "HARD",
+   "requester_id": "u04",
+   "agent_id": null,
+   "priority": "high",
+   "status": "new",
+   "opened_at": "2026-02-24 10:13",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0013",
+   "subject": "Не работает клавиатура",
+   "category_id": "HARD",
+   "requester_id": "u06",
+   "agent_id": "A01",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-02-08 16:50",
+   "resolved_at": "2026-02-08 21:30"
+  },
+  {
+   "ticket_id": "T0014",
+   "subject": "Нужна установка ПО",
+   "category_id": "SOFT",
+   "requester_id": "u29",
+   "agent_id": null,
+   "priority": "high",
+   "status": "new",
+   "opened_at": "2026-03-18 14:30",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0015",
+   "subject": "Обрыв Wi-Fi в кабинете",
+   "category_id": "NET",
+   "requester_id": "u04",
+   "agent_id": "A03",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-06-04 18:29",
+   "resolved_at": "2026-06-04 22:34"
+  },
+  {
+   "ticket_id": "T0016",
+   "subject": "Не запускается программа",
+   "category_id": "SOFT",
+   "requester_id": "u14",
+   "agent_id": "A03",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-02-11 14:25",
+   "resolved_at": "2026-02-13 08:10"
+  },
+  {
+   "ticket_id": "T0017",
+   "subject": "Не включается монитор",
+   "category_id": "HARD",
+   "requester_id": "u25",
+   "agent_id": "A05",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-02-12 13:19",
+   "resolved_at": "2026-02-13 09:46"
+  },
+  {
+   "ticket_id": "T0018",
+   "subject": "Зависает офисный пакет",
+   "category_id": "SOFT",
+   "requester_id": "u04",
+   "agent_id": "A06",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-05-25 14:08",
+   "resolved_at": "2026-05-27 13:59"
+  },
+  {
+   "ticket_id": "T0019",
+   "subject": "Не работает клавиатура",
+   "category_id": "HARD",
+   "requester_id": "u06",
+   "agent_id": "A02",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-30 16:55",
+   "resolved_at": "2026-06-02 17:29"
+  },
+  {
+   "ticket_id": "T0020",
+   "subject": "Заблокирована учётная запись",
+   "category_id": "ACC",
+   "requester_id": "u18",
+   "agent_id": "A06",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-05-23 12:51",
+   "resolved_at": "2026-05-25 23:25"
+  },
+  {
+   "ticket_id": "T0021",
+   "subject": "Замена мыши",
+   "category_id": "HARD",
+   "requester_id": "u12",
+   "agent_id": "A02",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-03-12 17:23",
+   "resolved_at": "2026-03-14 18:43"
+  },
+  {
+   "ticket_id": "T0022",
+   "subject": "Не работает VPN",
+   "category_id": "NET",
+   "requester_id": "u14",
+   "agent_id": "A05",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-01-13 14:22",
+   "resolved_at": "2026-01-13 19:21"
+  },
+  {
+   "ticket_id": "T0023",
+   "subject": "Медленный интернет",
+   "category_id": "NET",
+   "requester_id": "u24",
+   "agent_id": "A06",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-01-16 16:43",
+   "resolved_at": "2026-01-18 00:35"
+  },
+  {
+   "ticket_id": "T0024",
+   "subject": "Не работает VPN",
+   "category_id": "NET",
+   "requester_id": "u13",
+   "agent_id": "A06",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-03-19 12:32",
+   "resolved_at": "2026-03-23 03:48"
+  },
+  {
+   "ticket_id": "T0025",
+   "subject": "Ошибка отправки письма",
+   "category_id": "MAIL",
+   "requester_id": "u24",
+   "agent_id": "A05",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-14 14:52",
+   "resolved_at": "2026-05-14 16:56"
+  },
+  {
+   "ticket_id": "T0026",
+   "subject": "Обрыв Wi-Fi в кабинете",
+   "category_id": "NET",
+   "requester_id": "u04",
+   "agent_id": "A02",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-01-12 13:34",
+   "resolved_at": "2026-01-13 04:20"
+  },
+  {
+   "ticket_id": "T0027",
+   "subject": "Права доступа к папке",
+   "category_id": "ACC",
+   "requester_id": "u03",
+   "agent_id": "A04",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-03-30 09:52",
+   "resolved_at": "2026-03-30 16:25"
+  },
+  {
+   "ticket_id": "T0028",
+   "subject": "Права доступа к папке",
+   "category_id": "ACC",
+   "requester_id": "u12",
+   "agent_id": "A06",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-02-03 16:19",
+   "resolved_at": "2026-02-07 16:47"
+  },
+  {
+   "ticket_id": "T0029",
+   "subject": "Ошибка отправки письма",
+   "category_id": "MAIL",
+   "requester_id": "u07",
+   "agent_id": "A04",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-03-09 14:18",
+   "resolved_at": "2026-03-10 23:32"
+  },
+  {
+   "ticket_id": "T0030",
+   "subject": "Ошибка отправки письма",
+   "category_id": "MAIL",
+   "requester_id": "u28",
+   "agent_id": "A03",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-02-18 17:10",
+   "resolved_at": "2026-02-18 20:13"
+  },
+  {
+   "ticket_id": "T0031",
+   "subject": "Ошибка отправки письма",
+   "category_id": "MAIL",
+   "requester_id": "u18",
+   "agent_id": "A04",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-04-26 13:36",
+   "resolved_at": "2026-04-27 22:27"
+  },
+  {
+   "ticket_id": "T0032",
+   "subject": "Не открывается календарь",
+   "category_id": "MAIL",
+   "requester_id": "u06",
+   "agent_id": "A06",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-06-04 12:38",
+   "resolved_at": "2026-06-06 14:28"
+  },
+  {
+   "ticket_id": "T0033",
+   "subject": "Нужна установка ПО",
+   "category_id": "SOFT",
+   "requester_id": "u22",
+   "agent_id": "A04",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-03-21 13:31",
+   "resolved_at": "2026-03-25 00:36"
+  },
+  {
+   "ticket_id": "T0034",
+   "subject": "Медленный интернет",
+   "category_id": "NET",
+   "requester_id": "u08",
+   "agent_id": "A03",
+   "priority": "high",
+   "status": "in_progress",
+   "opened_at": "2026-03-05 18:13",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0035",
+   "subject": "Не открывается календарь",
+   "category_id": "MAIL",
+   "requester_id": "u14",
+   "agent_id": "A04",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-06-01 16:44",
+   "resolved_at": "2026-06-02 14:59"
+  },
+  {
+   "ticket_id": "T0036",
+   "subject": "Обрыв Wi-Fi в кабинете",
+   "category_id": "NET",
+   "requester_id": "u16",
+   "agent_id": "A04",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-05-15 13:46",
+   "resolved_at": "2026-05-18 13:39"
+  },
+  {
+   "ticket_id": "T0037",
+   "subject": "Права доступа к папке",
+   "category_id": "ACC",
+   "requester_id": "u24",
+   "agent_id": "A04",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-22 17:19",
+   "resolved_at": "2026-05-25 16:30"
+  },
+  {
+   "ticket_id": "T0038",
+   "subject": "Обрыв Wi-Fi в кабинете",
+   "category_id": "NET",
+   "requester_id": "u18",
+   "agent_id": "A04",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-02-25 13:25",
+   "resolved_at": "2026-02-25 19:03"
+  },
+  {
+   "ticket_id": "T0039",
+   "subject": "Зависает офисный пакет",
+   "category_id": "SOFT",
+   "requester_id": "u17",
+   "agent_id": "A04",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-03-07 13:19",
+   "resolved_at": "2026-03-08 10:26"
+  },
+  {
+   "ticket_id": "T0040",
+   "subject": "Ошибка при обновлении",
+   "category_id": "SOFT",
+   "requester_id": "u23",
+   "agent_id": "A06",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-02-17 11:21",
+   "resolved_at": "2026-02-17 13:03"
+  },
+  {
+   "ticket_id": "T0041",
+   "subject": "Обрыв Wi-Fi в кабинете",
+   "category_id": "NET",
+   "requester_id": "u18",
+   "agent_id": "A01",
+   "priority": "normal",
+   "status": "waiting",
+   "opened_at": "2026-02-13 15:40",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0042",
+   "subject": "Новая учётная запись",
+   "category_id": "ACC",
+   "requester_id": "u01",
+   "agent_id": "A04",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-23 14:26",
+   "resolved_at": "2026-05-27 02:22"
+  },
+  {
+   "ticket_id": "T0043",
+   "subject": "Медленный интернет",
+   "category_id": "NET",
+   "requester_id": "u19",
+   "agent_id": null,
+   "priority": "high",
+   "status": "new",
+   "opened_at": "2026-03-18 14:18",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0044",
+   "subject": "Права доступа к папке",
+   "category_id": "ACC",
+   "requester_id": "u03",
+   "agent_id": "A02",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-02 12:23",
+   "resolved_at": "2026-05-04 12:43"
+  },
+  {
+   "ticket_id": "T0045",
+   "subject": "Не запускается программа",
+   "category_id": "SOFT",
+   "requester_id": "u12",
+   "agent_id": "A05",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-04-01 16:29",
+   "resolved_at": "2026-04-02 09:30"
+  },
+  {
+   "ticket_id": "T0046",
+   "subject": "Обрыв Wi-Fi в кабинете",
+   "category_id": "NET",
+   "requester_id": "u21",
+   "agent_id": "A06",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-01 09:05",
+   "resolved_at": "2026-05-02 07:53"
+  },
+  {
+   "ticket_id": "T0047",
+   "subject": "Замятие бумаги",
+   "category_id": "PRN",
+   "requester_id": "u04",
+   "agent_id": "A05",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-06-04 11:52",
+   "resolved_at": "2026-06-07 10:34"
+  },
+  {
+   "ticket_id": "T0048",
+   "subject": "Зависает офисный пакет",
+   "category_id": "SOFT",
+   "requester_id": "u18",
+   "agent_id": "A03",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-05-26 16:36",
+   "resolved_at": "2026-05-29 20:54"
+  },
+  {
+   "ticket_id": "T0049",
+   "subject": "Ошибка при обновлении",
+   "category_id": "SOFT",
+   "requester_id": "u18",
+   "agent_id": "A01",
+   "priority": "low",
+   "status": "in_progress",
+   "opened_at": "2026-04-03 10:31",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0050",
+   "subject": "Не работает VPN",
+   "category_id": "NET",
+   "requester_id": "u03",
+   "agent_id": "A03",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-25 10:16",
+   "resolved_at": "2026-05-27 10:20"
+  },
+  {
+   "ticket_id": "T0051",
+   "subject": "Зависает офисный пакет",
+   "category_id": "SOFT",
+   "requester_id": "u17",
+   "agent_id": "A05",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-04-02 14:32",
+   "resolved_at": "2026-04-02 18:06"
+  },
+  {
+   "ticket_id": "T0052",
+   "subject": "Не запускается программа",
+   "category_id": "SOFT",
+   "requester_id": "u16",
+   "agent_id": "A02",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-04-20 09:03",
+   "resolved_at": "2026-04-22 09:23"
+  },
+  {
+   "ticket_id": "T0053",
+   "subject": "Не запускается программа",
+   "category_id": "SOFT",
+   "requester_id": "u26",
+   "agent_id": "A01",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-01-31 16:40",
+   "resolved_at": "2026-02-01 23:42"
+  },
+  {
+   "ticket_id": "T0054",
+   "subject": "Не включается монитор",
+   "category_id": "HARD",
+   "requester_id": "u06",
+   "agent_id": "A01",
+   "priority": "normal",
+   "status": "in_progress",
+   "opened_at": "2026-04-17 09:46",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0055",
+   "subject": "Переполнен ящик",
+   "category_id": "MAIL",
+   "requester_id": "u29",
+   "agent_id": "A02",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-05-11 17:10",
+   "resolved_at": "2026-05-12 06:40"
+  },
+  {
+   "ticket_id": "T0056",
+   "subject": "Нужна установка ПО",
+   "category_id": "SOFT",
+   "requester_id": "u02",
+   "agent_id": "A05",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-03-19 10:26",
+   "resolved_at": "2026-03-22 09:55"
+  },
+  {
+   "ticket_id": "T0057",
+   "subject": "Переполнен ящик",
+   "category_id": "MAIL",
+   "requester_id": "u13",
+   "agent_id": "A05",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-03-15 08:30",
+   "resolved_at": "2026-03-15 12:12"
+  },
+  {
+   "ticket_id": "T0058",
+   "subject": "Не запускается программа",
+   "category_id": "SOFT",
+   "requester_id": "u11",
+   "agent_id": null,
+   "priority": "normal",
+   "status": "new",
+   "opened_at": "2026-02-24 15:35",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0059",
+   "subject": "Шумит системный блок",
+   "category_id": "HARD",
+   "requester_id": "u05",
+   "agent_id": "A04",
+   "priority": "high",
+   "status": "waiting",
+   "opened_at": "2026-06-06 17:19",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0060",
+   "subject": "Обрыв Wi-Fi в кабинете",
+   "category_id": "NET",
+   "requester_id": "u13",
+   "agent_id": "A05",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-05-19 15:12",
+   "resolved_at": "2026-05-20 09:00"
+  },
+  {
+   "ticket_id": "T0061",
+   "subject": "Не открывается календарь",
+   "category_id": "MAIL",
+   "requester_id": "u18",
+   "agent_id": "A06",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-01-19 14:28",
+   "resolved_at": "2026-01-19 22:17"
+  },
+  {
+   "ticket_id": "T0062",
+   "subject": "Не запускается программа",
+   "category_id": "SOFT",
+   "requester_id": "u17",
+   "agent_id": "A05",
+   "priority": "high",
+   "status": "in_progress",
+   "opened_at": "2026-05-14 09:34",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0063",
+   "subject": "Не открывается календарь",
+   "category_id": "MAIL",
+   "requester_id": "u21",
+   "agent_id": "A03",
+   "priority": "low",
+   "status": "waiting",
+   "opened_at": "2026-06-11 09:36",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0064",
+   "subject": "Не включается монитор",
+   "category_id": "HARD",
+   "requester_id": "u24",
+   "agent_id": "A04",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-03-29 12:58",
+   "resolved_at": "2026-03-30 06:47"
+  },
+  {
+   "ticket_id": "T0065",
+   "subject": "Ошибка отправки письма",
+   "category_id": "MAIL",
+   "requester_id": "u23",
+   "agent_id": "A05",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-02-23 09:44",
+   "resolved_at": "2026-02-24 17:32"
+  },
+  {
+   "ticket_id": "T0066",
+   "subject": "Переполнен ящик",
+   "category_id": "MAIL",
+   "requester_id": "u30",
+   "agent_id": null,
+   "priority": "normal",
+   "status": "new",
+   "opened_at": "2026-02-25 16:49",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0067",
+   "subject": "Не приходит почта",
+   "category_id": "MAIL",
+   "requester_id": "u28",
+   "agent_id": "A06",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-06-09 10:58",
+   "resolved_at": "2026-06-09 22:02"
+  },
+  {
+   "ticket_id": "T0068",
+   "subject": "Зависает офисный пакет",
+   "category_id": "SOFT",
+   "requester_id": "u27",
+   "agent_id": "A05",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-05-28 16:48",
+   "resolved_at": "2026-05-29 15:55"
+  },
+  {
+   "ticket_id": "T0069",
+   "subject": "Зависает офисный пакет",
+   "category_id": "SOFT",
+   "requester_id": "u13",
+   "agent_id": "A03",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-04-15 12:05",
+   "resolved_at": "2026-04-17 23:01"
+  },
+  {
+   "ticket_id": "T0070",
+   "subject": "Не запускается программа",
+   "category_id": "SOFT",
+   "requester_id": "u12",
+   "agent_id": "A01",
+   "priority": "low",
+   "status": "waiting",
+   "opened_at": "2026-02-02 09:37",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0071",
+   "subject": "Не открывается календарь",
+   "category_id": "MAIL",
+   "requester_id": "u01",
+   "agent_id": "A06",
+   "priority": "low",
+   "status": "in_progress",
+   "opened_at": "2026-01-28 14:12",
+   "resolved_at": null
+  },
+  {
+   "ticket_id": "T0072",
+   "subject": "Обрыв Wi-Fi в кабинете",
+   "category_id": "NET",
+   "requester_id": "u08",
+   "agent_id": "A04",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-05-11 10:28",
+   "resolved_at": "2026-05-12 12:39"
+  },
+  {
+   "ticket_id": "T0073",
+   "subject": "Зависает офисный пакет",
+   "category_id": "SOFT",
+   "requester_id": "u24",
+   "agent_id": "A01",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-01-24 14:41",
+   "resolved_at": "2026-01-27 14:11"
+  },
+  {
+   "ticket_id": "T0074",
+   "subject": "Не определяется сканер",
+   "category_id": "PRN",
+   "requester_id": "u01",
+   "agent_id": "A01",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-03-31 13:19",
+   "resolved_at": "2026-03-31 16:52"
+  },
+  {
+   "ticket_id": "T0075",
+   "subject": "Не работает клавиатура",
+   "category_id": "HARD",
+   "requester_id": "u09",
+   "agent_id": "A05",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-06-09 12:44",
+   "resolved_at": "2026-06-10 09:43"
+  },
+  {
+   "ticket_id": "T0076",
+   "subject": "Шумит системный блок",
+   "category_id": "HARD",
+   "requester_id": "u28",
+   "agent_id": "A03",
+   "priority": "low",
+   "status": "resolved",
+   "opened_at": "2026-05-05 10:52",
+   "resolved_at": "2026-05-05 17:09"
+  },
+  {
+   "ticket_id": "T0077",
+   "subject": "Замена мыши",
+   "category_id": "HARD",
+   "requester_id": "u24",
+   "agent_id": "A05",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-02-12 13:55",
+   "resolved_at": "2026-02-12 18:26"
+  },
+  {
+   "ticket_id": "T0078",
+   "subject": "Не запускается программа",
+   "category_id": "SOFT",
+   "requester_id": "u19",
+   "agent_id": "A03",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-01-15 13:54",
+   "resolved_at": "2026-01-16 16:44"
+  },
+  {
+   "ticket_id": "T0079",
+   "subject": "Медленный интернет",
+   "category_id": "NET",
+   "requester_id": "u11",
+   "agent_id": "A06",
+   "priority": "normal",
+   "status": "resolved",
+   "opened_at": "2026-04-20 13:28",
+   "resolved_at": "2026-04-20 23:57"
+  },
+  {
+   "ticket_id": "T0080",
+   "subject": "Переполнен ящик",
+   "category_id": "MAIL",
+   "requester_id": "u28",
+   "agent_id": "A05",
+   "priority": "high",
+   "status": "resolved",
+   "opened_at": "2026-05-30 15:36",
+   "resolved_at": "2026-05-30 19:16"
+  }
+ ],
+ "events": [
+  {
+   "event_id": "E0001",
+   "ticket_id": "T0001",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-09 18:45"
+  },
+  {
+   "event_id": "E0002",
+   "ticket_id": "T0001",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-11 18:17"
+  },
+  {
+   "event_id": "E0003",
+   "ticket_id": "T0002",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-04 18:44"
+  },
+  {
+   "event_id": "E0004",
+   "ticket_id": "T0002",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-06 17:48"
+  },
+  {
+   "event_id": "E0005",
+   "ticket_id": "T0004",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-23 18:28"
+  },
+  {
+   "event_id": "E0006",
+   "ticket_id": "T0004",
+   "event_kind": "waiting",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-24 00:28"
+  },
+  {
+   "event_id": "E0007",
+   "ticket_id": "T0004",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-24 20:28"
+  },
+  {
+   "event_id": "E0008",
+   "ticket_id": "T0004",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-26 20:12"
+  },
+  {
+   "event_id": "E0009",
+   "ticket_id": "T0005",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-03-27 11:24"
+  },
+  {
+   "event_id": "E0010",
+   "ticket_id": "T0005",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-03-28 18:15"
+  },
+  {
+   "event_id": "E0011",
+   "ticket_id": "T0006",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-01-30 09:39"
+  },
+  {
+   "event_id": "E0012",
+   "ticket_id": "T0006",
+   "event_kind": "waiting",
+   "agent_id": "A03",
+   "occurred_at": "2026-01-30 17:39"
+  },
+  {
+   "event_id": "E0013",
+   "ticket_id": "T0006",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-01-31 05:39"
+  },
+  {
+   "event_id": "E0014",
+   "ticket_id": "T0006",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-01-31 14:07"
+  },
+  {
+   "event_id": "E0015",
+   "ticket_id": "T0007",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-25 13:06"
+  },
+  {
+   "event_id": "E0016",
+   "ticket_id": "T0007",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-25 15:41"
+  },
+  {
+   "event_id": "E0017",
+   "ticket_id": "T0008",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-31 09:56"
+  },
+  {
+   "event_id": "E0018",
+   "ticket_id": "T0008",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-31 11:04"
+  },
+  {
+   "event_id": "E0019",
+   "ticket_id": "T0009",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-03-22 16:52"
+  },
+  {
+   "event_id": "E0020",
+   "ticket_id": "T0009",
+   "event_kind": "resolved",
+   "agent_id": "A01",
+   "occurred_at": "2026-03-23 13:03"
+  },
+  {
+   "event_id": "E0021",
+   "ticket_id": "T0010",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-05 10:37"
+  },
+  {
+   "event_id": "E0022",
+   "ticket_id": "T0010",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-05 15:37"
+  },
+  {
+   "event_id": "E0023",
+   "ticket_id": "T0011",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-27 11:19"
+  },
+  {
+   "event_id": "E0024",
+   "ticket_id": "T0011",
+   "event_kind": "waiting",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-27 16:19"
+  },
+  {
+   "event_id": "E0025",
+   "ticket_id": "T0011",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-28 11:19"
+  },
+  {
+   "event_id": "E0026",
+   "ticket_id": "T0011",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-28 16:55"
+  },
+  {
+   "event_id": "E0027",
+   "ticket_id": "T0013",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-02-08 18:14"
+  },
+  {
+   "event_id": "E0028",
+   "ticket_id": "T0013",
+   "event_kind": "resolved",
+   "agent_id": "A01",
+   "occurred_at": "2026-02-08 21:30"
+  },
+  {
+   "event_id": "E0029",
+   "ticket_id": "T0015",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-06-04 20:35"
+  },
+  {
+   "event_id": "E0030",
+   "ticket_id": "T0015",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-06-04 22:34"
+  },
+  {
+   "event_id": "E0031",
+   "ticket_id": "T0016",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-11 16:14"
+  },
+  {
+   "event_id": "E0032",
+   "ticket_id": "T0016",
+   "event_kind": "waiting",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-11 22:14"
+  },
+  {
+   "event_id": "E0033",
+   "ticket_id": "T0016",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-12 01:14"
+  },
+  {
+   "event_id": "E0034",
+   "ticket_id": "T0016",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-13 08:10"
+  },
+  {
+   "event_id": "E0035",
+   "ticket_id": "T0017",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-02-12 13:34"
+  },
+  {
+   "event_id": "E0036",
+   "ticket_id": "T0017",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-02-13 09:46"
+  },
+  {
+   "event_id": "E0037",
+   "ticket_id": "T0018",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-25 15:35"
+  },
+  {
+   "event_id": "E0038",
+   "ticket_id": "T0018",
+   "event_kind": "waiting",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-25 18:35"
+  },
+  {
+   "event_id": "E0039",
+   "ticket_id": "T0018",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-26 07:35"
+  },
+  {
+   "event_id": "E0040",
+   "ticket_id": "T0018",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-27 13:59"
+  },
+  {
+   "event_id": "E0041",
+   "ticket_id": "T0019",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-30 18:03"
+  },
+  {
+   "event_id": "E0042",
+   "ticket_id": "T0019",
+   "event_kind": "waiting",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-30 23:03"
+  },
+  {
+   "event_id": "E0043",
+   "ticket_id": "T0019",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-31 18:03"
+  },
+  {
+   "event_id": "E0044",
+   "ticket_id": "T0019",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-06-02 17:29"
+  },
+  {
+   "event_id": "E0045",
+   "ticket_id": "T0020",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-23 14:22"
+  },
+  {
+   "event_id": "E0046",
+   "ticket_id": "T0020",
+   "event_kind": "waiting",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-23 15:22"
+  },
+  {
+   "event_id": "E0047",
+   "ticket_id": "T0020",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-24 00:22"
+  },
+  {
+   "event_id": "E0048",
+   "ticket_id": "T0020",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-25 23:25"
+  },
+  {
+   "event_id": "E0049",
+   "ticket_id": "T0021",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-03-12 19:08"
+  },
+  {
+   "event_id": "E0050",
+   "ticket_id": "T0021",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-03-14 18:43"
+  },
+  {
+   "event_id": "E0051",
+   "ticket_id": "T0022",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-01-13 16:16"
+  },
+  {
+   "event_id": "E0052",
+   "ticket_id": "T0022",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-01-13 19:21"
+  },
+  {
+   "event_id": "E0053",
+   "ticket_id": "T0023",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-16 18:11"
+  },
+  {
+   "event_id": "E0054",
+   "ticket_id": "T0023",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-18 00:35"
+  },
+  {
+   "event_id": "E0055",
+   "ticket_id": "T0024",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-03-19 13:30"
+  },
+  {
+   "event_id": "E0056",
+   "ticket_id": "T0024",
+   "event_kind": "waiting",
+   "agent_id": "A06",
+   "occurred_at": "2026-03-19 18:30"
+  },
+  {
+   "event_id": "E0057",
+   "ticket_id": "T0024",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-03-20 05:30"
+  },
+  {
+   "event_id": "E0058",
+   "ticket_id": "T0024",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-03-23 03:48"
+  },
+  {
+   "event_id": "E0059",
+   "ticket_id": "T0025",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-14 15:45"
+  },
+  {
+   "event_id": "E0060",
+   "ticket_id": "T0025",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-14 16:56"
+  },
+  {
+   "event_id": "E0061",
+   "ticket_id": "T0026",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-01-12 16:00"
+  },
+  {
+   "event_id": "E0062",
+   "ticket_id": "T0026",
+   "event_kind": "waiting",
+   "agent_id": "A02",
+   "occurred_at": "2026-01-12 20:00"
+  },
+  {
+   "event_id": "E0063",
+   "ticket_id": "T0026",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-01-13 02:00"
+  },
+  {
+   "event_id": "E0064",
+   "ticket_id": "T0026",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-01-13 04:20"
+  },
+  {
+   "event_id": "E0065",
+   "ticket_id": "T0027",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-30 10:32"
+  },
+  {
+   "event_id": "E0066",
+   "ticket_id": "T0027",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-30 16:25"
+  },
+  {
+   "event_id": "E0067",
+   "ticket_id": "T0028",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-02-03 17:26"
+  },
+  {
+   "event_id": "E0068",
+   "ticket_id": "T0028",
+   "event_kind": "waiting",
+   "agent_id": "A06",
+   "occurred_at": "2026-02-04 00:26"
+  },
+  {
+   "event_id": "E0069",
+   "ticket_id": "T0028",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-02-04 18:26"
+  },
+  {
+   "event_id": "E0070",
+   "ticket_id": "T0028",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-02-07 16:47"
+  },
+  {
+   "event_id": "E0071",
+   "ticket_id": "T0029",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-09 16:05"
+  },
+  {
+   "event_id": "E0072",
+   "ticket_id": "T0029",
+   "event_kind": "waiting",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-10 00:05"
+  },
+  {
+   "event_id": "E0073",
+   "ticket_id": "T0029",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-10 20:05"
+  },
+  {
+   "event_id": "E0074",
+   "ticket_id": "T0029",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-10 23:32"
+  },
+  {
+   "event_id": "E0075",
+   "ticket_id": "T0030",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-18 17:56"
+  },
+  {
+   "event_id": "E0076",
+   "ticket_id": "T0030",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-02-18 20:13"
+  },
+  {
+   "event_id": "E0077",
+   "ticket_id": "T0031",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-04-26 16:05"
+  },
+  {
+   "event_id": "E0078",
+   "ticket_id": "T0031",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-04-27 22:27"
+  },
+  {
+   "event_id": "E0079",
+   "ticket_id": "T0032",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-06-04 14:34"
+  },
+  {
+   "event_id": "E0080",
+   "ticket_id": "T0032",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-06-06 14:28"
+  },
+  {
+   "event_id": "E0081",
+   "ticket_id": "T0033",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-21 15:52"
+  },
+  {
+   "event_id": "E0082",
+   "ticket_id": "T0033",
+   "event_kind": "waiting",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-21 21:52"
+  },
+  {
+   "event_id": "E0083",
+   "ticket_id": "T0033",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-22 01:52"
+  },
+  {
+   "event_id": "E0084",
+   "ticket_id": "T0033",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-25 00:36"
+  },
+  {
+   "event_id": "E0085",
+   "ticket_id": "T0034",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-03-05 18:44"
+  },
+  {
+   "event_id": "E0086",
+   "ticket_id": "T0035",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-06-01 18:21"
+  },
+  {
+   "event_id": "E0087",
+   "ticket_id": "T0035",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-06-02 14:59"
+  },
+  {
+   "event_id": "E0088",
+   "ticket_id": "T0036",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-15 14:46"
+  },
+  {
+   "event_id": "E0089",
+   "ticket_id": "T0036",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-18 13:39"
+  },
+  {
+   "event_id": "E0090",
+   "ticket_id": "T0037",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-22 17:52"
+  },
+  {
+   "event_id": "E0091",
+   "ticket_id": "T0037",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-25 16:30"
+  },
+  {
+   "event_id": "E0092",
+   "ticket_id": "T0038",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-02-25 14:02"
+  },
+  {
+   "event_id": "E0093",
+   "ticket_id": "T0038",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-02-25 19:03"
+  },
+  {
+   "event_id": "E0094",
+   "ticket_id": "T0039",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-07 14:03"
+  },
+  {
+   "event_id": "E0095",
+   "ticket_id": "T0039",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-08 10:26"
+  },
+  {
+   "event_id": "E0096",
+   "ticket_id": "T0040",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-02-17 11:46"
+  },
+  {
+   "event_id": "E0097",
+   "ticket_id": "T0040",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-02-17 13:03"
+  },
+  {
+   "event_id": "E0098",
+   "ticket_id": "T0041",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-02-13 16:37"
+  },
+  {
+   "event_id": "E0099",
+   "ticket_id": "T0041",
+   "event_kind": "waiting",
+   "agent_id": "A01",
+   "occurred_at": "2026-02-13 19:37"
+  },
+  {
+   "event_id": "E0100",
+   "ticket_id": "T0042",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-23 16:20"
+  },
+  {
+   "event_id": "E0101",
+   "ticket_id": "T0042",
+   "event_kind": "waiting",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-23 22:20"
+  },
+  {
+   "event_id": "E0102",
+   "ticket_id": "T0042",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-24 04:20"
+  },
+  {
+   "event_id": "E0103",
+   "ticket_id": "T0042",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-27 02:22"
+  },
+  {
+   "event_id": "E0104",
+   "ticket_id": "T0044",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-02 13:30"
+  },
+  {
+   "event_id": "E0105",
+   "ticket_id": "T0044",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-04 12:43"
+  },
+  {
+   "event_id": "E0106",
+   "ticket_id": "T0045",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-04-01 18:42"
+  },
+  {
+   "event_id": "E0107",
+   "ticket_id": "T0045",
+   "event_kind": "waiting",
+   "agent_id": "A05",
+   "occurred_at": "2026-04-01 22:42"
+  },
+  {
+   "event_id": "E0108",
+   "ticket_id": "T0045",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-04-02 06:42"
+  },
+  {
+   "event_id": "E0109",
+   "ticket_id": "T0045",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-04-02 09:30"
+  },
+  {
+   "event_id": "E0110",
+   "ticket_id": "T0046",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-01 10:23"
+  },
+  {
+   "event_id": "E0111",
+   "ticket_id": "T0046",
+   "event_kind": "waiting",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-01 16:23"
+  },
+  {
+   "event_id": "E0112",
+   "ticket_id": "T0046",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-02 06:23"
+  },
+  {
+   "event_id": "E0113",
+   "ticket_id": "T0046",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-05-02 07:53"
+  },
+  {
+   "event_id": "E0114",
+   "ticket_id": "T0047",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-06-04 12:14"
+  },
+  {
+   "event_id": "E0115",
+   "ticket_id": "T0047",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-06-07 10:34"
+  },
+  {
+   "event_id": "E0116",
+   "ticket_id": "T0048",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-26 16:55"
+  },
+  {
+   "event_id": "E0117",
+   "ticket_id": "T0048",
+   "event_kind": "waiting",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-26 17:55"
+  },
+  {
+   "event_id": "E0118",
+   "ticket_id": "T0048",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-26 21:55"
+  },
+  {
+   "event_id": "E0119",
+   "ticket_id": "T0048",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-29 20:54"
+  },
+  {
+   "event_id": "E0120",
+   "ticket_id": "T0049",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-04-03 11:24"
+  },
+  {
+   "event_id": "E0121",
+   "ticket_id": "T0050",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-25 11:05"
+  },
+  {
+   "event_id": "E0122",
+   "ticket_id": "T0050",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-27 10:20"
+  },
+  {
+   "event_id": "E0123",
+   "ticket_id": "T0051",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-04-02 15:29"
+  },
+  {
+   "event_id": "E0124",
+   "ticket_id": "T0051",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-04-02 18:06"
+  },
+  {
+   "event_id": "E0125",
+   "ticket_id": "T0052",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-04-20 10:28"
+  },
+  {
+   "event_id": "E0126",
+   "ticket_id": "T0052",
+   "event_kind": "waiting",
+   "agent_id": "A02",
+   "occurred_at": "2026-04-20 16:28"
+  },
+  {
+   "event_id": "E0127",
+   "ticket_id": "T0052",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-04-21 02:28"
+  },
+  {
+   "event_id": "E0128",
+   "ticket_id": "T0052",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-04-22 09:23"
+  },
+  {
+   "event_id": "E0129",
+   "ticket_id": "T0053",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-01-31 17:17"
+  },
+  {
+   "event_id": "E0130",
+   "ticket_id": "T0053",
+   "event_kind": "resolved",
+   "agent_id": "A01",
+   "occurred_at": "2026-02-01 23:42"
+  },
+  {
+   "event_id": "E0131",
+   "ticket_id": "T0054",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-04-17 10:51"
+  },
+  {
+   "event_id": "E0132",
+   "ticket_id": "T0055",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-11 19:23"
+  },
+  {
+   "event_id": "E0133",
+   "ticket_id": "T0055",
+   "event_kind": "waiting",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-11 21:23"
+  },
+  {
+   "event_id": "E0134",
+   "ticket_id": "T0055",
+   "event_kind": "in_progress",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-12 04:23"
+  },
+  {
+   "event_id": "E0135",
+   "ticket_id": "T0055",
+   "event_kind": "resolved",
+   "agent_id": "A02",
+   "occurred_at": "2026-05-12 06:40"
+  },
+  {
+   "event_id": "E0136",
+   "ticket_id": "T0056",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-03-19 11:18"
+  },
+  {
+   "event_id": "E0137",
+   "ticket_id": "T0056",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-03-22 09:55"
+  },
+  {
+   "event_id": "E0138",
+   "ticket_id": "T0057",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-03-15 09:02"
+  },
+  {
+   "event_id": "E0139",
+   "ticket_id": "T0057",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-03-15 12:12"
+  },
+  {
+   "event_id": "E0140",
+   "ticket_id": "T0059",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-06-06 18:07"
+  },
+  {
+   "event_id": "E0141",
+   "ticket_id": "T0059",
+   "event_kind": "waiting",
+   "agent_id": "A04",
+   "occurred_at": "2026-06-07 00:07"
+  },
+  {
+   "event_id": "E0142",
+   "ticket_id": "T0060",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-19 16:53"
+  },
+  {
+   "event_id": "E0143",
+   "ticket_id": "T0060",
+   "event_kind": "waiting",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-19 17:53"
+  },
+  {
+   "event_id": "E0144",
+   "ticket_id": "T0060",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-20 03:53"
+  },
+  {
+   "event_id": "E0145",
+   "ticket_id": "T0060",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-20 09:00"
+  },
+  {
+   "event_id": "E0146",
+   "ticket_id": "T0061",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-19 16:35"
+  },
+  {
+   "event_id": "E0147",
+   "ticket_id": "T0061",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-19 22:17"
+  },
+  {
+   "event_id": "E0148",
+   "ticket_id": "T0062",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-14 11:59"
+  },
+  {
+   "event_id": "E0149",
+   "ticket_id": "T0062",
+   "event_kind": "waiting",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-14 18:59"
+  },
+  {
+   "event_id": "E0150",
+   "ticket_id": "T0062",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-15 04:59"
+  },
+  {
+   "event_id": "E0151",
+   "ticket_id": "T0063",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-06-11 11:39"
+  },
+  {
+   "event_id": "E0152",
+   "ticket_id": "T0063",
+   "event_kind": "waiting",
+   "agent_id": "A03",
+   "occurred_at": "2026-06-11 13:39"
+  },
+  {
+   "event_id": "E0153",
+   "ticket_id": "T0064",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-29 15:08"
+  },
+  {
+   "event_id": "E0154",
+   "ticket_id": "T0064",
+   "event_kind": "waiting",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-29 21:08"
+  },
+  {
+   "event_id": "E0155",
+   "ticket_id": "T0064",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-30 04:08"
+  },
+  {
+   "event_id": "E0156",
+   "ticket_id": "T0064",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-03-30 06:47"
+  },
+  {
+   "event_id": "E0157",
+   "ticket_id": "T0065",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-02-23 11:19"
+  },
+  {
+   "event_id": "E0158",
+   "ticket_id": "T0065",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-02-24 17:32"
+  },
+  {
+   "event_id": "E0159",
+   "ticket_id": "T0067",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-06-09 13:15"
+  },
+  {
+   "event_id": "E0160",
+   "ticket_id": "T0067",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-06-09 22:02"
+  },
+  {
+   "event_id": "E0161",
+   "ticket_id": "T0068",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-28 19:07"
+  },
+  {
+   "event_id": "E0162",
+   "ticket_id": "T0068",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-29 15:55"
+  },
+  {
+   "event_id": "E0163",
+   "ticket_id": "T0069",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-04-15 12:22"
+  },
+  {
+   "event_id": "E0164",
+   "ticket_id": "T0069",
+   "event_kind": "waiting",
+   "agent_id": "A03",
+   "occurred_at": "2026-04-15 16:22"
+  },
+  {
+   "event_id": "E0165",
+   "ticket_id": "T0069",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-04-15 23:22"
+  },
+  {
+   "event_id": "E0166",
+   "ticket_id": "T0069",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-04-17 23:01"
+  },
+  {
+   "event_id": "E0167",
+   "ticket_id": "T0070",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-02-02 11:44"
+  },
+  {
+   "event_id": "E0168",
+   "ticket_id": "T0070",
+   "event_kind": "waiting",
+   "agent_id": "A01",
+   "occurred_at": "2026-02-02 17:44"
+  },
+  {
+   "event_id": "E0169",
+   "ticket_id": "T0071",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-28 16:07"
+  },
+  {
+   "event_id": "E0170",
+   "ticket_id": "T0071",
+   "event_kind": "waiting",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-28 18:07"
+  },
+  {
+   "event_id": "E0171",
+   "ticket_id": "T0071",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-01-29 02:07"
+  },
+  {
+   "event_id": "E0172",
+   "ticket_id": "T0072",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-11 11:11"
+  },
+  {
+   "event_id": "E0173",
+   "ticket_id": "T0072",
+   "event_kind": "waiting",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-11 19:11"
+  },
+  {
+   "event_id": "E0174",
+   "ticket_id": "T0072",
+   "event_kind": "in_progress",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-12 10:11"
+  },
+  {
+   "event_id": "E0175",
+   "ticket_id": "T0072",
+   "event_kind": "resolved",
+   "agent_id": "A04",
+   "occurred_at": "2026-05-12 12:39"
+  },
+  {
+   "event_id": "E0176",
+   "ticket_id": "T0073",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-01-24 15:56"
+  },
+  {
+   "event_id": "E0177",
+   "ticket_id": "T0073",
+   "event_kind": "resolved",
+   "agent_id": "A01",
+   "occurred_at": "2026-01-27 14:11"
+  },
+  {
+   "event_id": "E0178",
+   "ticket_id": "T0074",
+   "event_kind": "in_progress",
+   "agent_id": "A01",
+   "occurred_at": "2026-03-31 14:26"
+  },
+  {
+   "event_id": "E0179",
+   "ticket_id": "T0074",
+   "event_kind": "resolved",
+   "agent_id": "A01",
+   "occurred_at": "2026-03-31 16:52"
+  },
+  {
+   "event_id": "E0180",
+   "ticket_id": "T0075",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-06-09 15:08"
+  },
+  {
+   "event_id": "E0181",
+   "ticket_id": "T0075",
+   "event_kind": "waiting",
+   "agent_id": "A05",
+   "occurred_at": "2026-06-09 22:08"
+  },
+  {
+   "event_id": "E0182",
+   "ticket_id": "T0075",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-06-10 08:08"
+  },
+  {
+   "event_id": "E0183",
+   "ticket_id": "T0075",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-06-10 09:43"
+  },
+  {
+   "event_id": "E0184",
+   "ticket_id": "T0076",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-05 12:09"
+  },
+  {
+   "event_id": "E0185",
+   "ticket_id": "T0076",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-05-05 17:09"
+  },
+  {
+   "event_id": "E0186",
+   "ticket_id": "T0077",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-02-12 16:03"
+  },
+  {
+   "event_id": "E0187",
+   "ticket_id": "T0077",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-02-12 18:26"
+  },
+  {
+   "event_id": "E0188",
+   "ticket_id": "T0078",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-01-15 16:06"
+  },
+  {
+   "event_id": "E0189",
+   "ticket_id": "T0078",
+   "event_kind": "waiting",
+   "agent_id": "A03",
+   "occurred_at": "2026-01-15 23:06"
+  },
+  {
+   "event_id": "E0190",
+   "ticket_id": "T0078",
+   "event_kind": "in_progress",
+   "agent_id": "A03",
+   "occurred_at": "2026-01-16 15:06"
+  },
+  {
+   "event_id": "E0191",
+   "ticket_id": "T0078",
+   "event_kind": "resolved",
+   "agent_id": "A03",
+   "occurred_at": "2026-01-16 16:44"
+  },
+  {
+   "event_id": "E0192",
+   "ticket_id": "T0079",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-04-20 14:43"
+  },
+  {
+   "event_id": "E0193",
+   "ticket_id": "T0079",
+   "event_kind": "waiting",
+   "agent_id": "A06",
+   "occurred_at": "2026-04-20 18:43"
+  },
+  {
+   "event_id": "E0194",
+   "ticket_id": "T0079",
+   "event_kind": "in_progress",
+   "agent_id": "A06",
+   "occurred_at": "2026-04-20 21:43"
+  },
+  {
+   "event_id": "E0195",
+   "ticket_id": "T0079",
+   "event_kind": "resolved",
+   "agent_id": "A06",
+   "occurred_at": "2026-04-20 23:57"
+  },
+  {
+   "event_id": "E0196",
+   "ticket_id": "T0080",
+   "event_kind": "in_progress",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-30 17:58"
+  },
+  {
+   "event_id": "E0197",
+   "ticket_id": "T0080",
+   "event_kind": "resolved",
+   "agent_id": "A05",
+   "occurred_at": "2026-05-30 19:16"
+  }
+ ]
+}
